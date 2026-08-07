@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  --color-brand: #7b3fa0;
+  --color-brand-dark: #4c2a8f;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, Arial, sans-serif;
+  background-color: #f7f5fc;
+}
