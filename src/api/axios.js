@@ -1,7 +1,12 @@
 import axios from "axios";
 
+// In local dev, VITE_API_URL is left unset and requests go to "/api", which
+// Vite's dev-server proxy (vite.config.js) forwards to http://localhost:5000.
+// In production (Vercel), there is no such proxy - the built static files are
+// served with nothing behind them - so VITE_API_URL must point directly at
+// the deployed Render backend, e.g. https://your-app.onrender.com/api.
 const api = axios.create({
-  baseURL: "/api",
+  baseURL: import.meta.env.VITE_API_URL || "/api",
 });
 
 // Attach the JWT (if present) to every outgoing request.
