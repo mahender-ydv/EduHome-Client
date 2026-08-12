@@ -13,8 +13,24 @@ const Navbar = () => {
   return (
     <header className="bg-[#2b1f6b] text-white sticky top-0 z-20 shadow-md">
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-        <Link to="/" className="text-xl font-bold tracking-tight">
+        {/* <Link to="/" className="text-xl font-bold tracking-tight flex">
           Edu<span className="text-orange-400">Home</span>
+        </Link> */}
+        <Link
+          to="/"
+          className="flex items-center gap-2 group"
+          aria-label="EduHome Home"
+        >
+          <img
+            src="/eduhome.png"
+            alt="EduHome"
+            className="w-10 h-10 object-contain transition-transform duration-200 group-hover:scale-105"
+          />
+
+          <span className="text-2xl font-extrabold tracking-tight leading-none">
+            <span className="text-white">Edu</span>
+            <span className="text-orange-400">Home</span>
+          </span>
         </Link>
 
         <nav className="flex items-center gap-4 text-sm">
